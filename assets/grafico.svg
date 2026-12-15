@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#efe7d3"/>
+<g transform="translate(238.6 20.0) scale(0.7198)">
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="583" viewBox="0 0 476 583">
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<line x1="46" y1="46" x2="46" y2="504" stroke="#e3d9c2"/>
+<line x1="80" y1="46" x2="80" y2="504" stroke="#e3d9c2"/>
+<line x1="114" y1="46" x2="114" y2="504" stroke="#e3d9c2"/>
+<line x1="148" y1="46" x2="148" y2="504" stroke="#e3d9c2"/>
+<line x1="182" y1="46" x2="182" y2="504" stroke="#e3d9c2"/>
+<line x1="216" y1="46" x2="216" y2="504" stroke="#e3d9c2"/>
+<line x1="250" y1="46" x2="250" y2="504" stroke="#e3d9c2"/>
+<line x1="284" y1="46" x2="284" y2="504" stroke="#e3d9c2"/>
+<line x1="318" y1="46" x2="318" y2="504" stroke="#e3d9c2"/>
+<line x1="352" y1="46" x2="352" y2="504" stroke="#e3d9c2"/>
+<line x1="386" y1="46" x2="386" y2="504" stroke="#e3d9c2"/>
+<line x1="420" y1="46" x2="420" y2="504" stroke="#e3d9c2"/>
+<line x1="46" y1="46" x2="430" y2="46" stroke="#e3d9c2"/>
+<line x1="46" y1="80" x2="430" y2="80" stroke="#e3d9c2"/>
+<line x1="46" y1="114" x2="430" y2="114" stroke="#e3d9c2"/>
+<line x1="46" y1="148" x2="430" y2="148" stroke="#e3d9c2"/>
+<line x1="46" y1="182" x2="430" y2="182" stroke="#e3d9c2"/>
+<line x1="46" y1="216" x2="430" y2="216" stroke="#e3d9c2"/>
+<line x1="46" y1="250" x2="430" y2="250" stroke="#e3d9c2"/>
+<line x1="46" y1="284" x2="430" y2="284" stroke="#e3d9c2"/>
+<line x1="46" y1="318" x2="430" y2="318" stroke="#e3d9c2"/>
+<line x1="46" y1="352" x2="430" y2="352" stroke="#e3d9c2"/>
+<line x1="46" y1="386" x2="430" y2="386" stroke="#e3d9c2"/>
+<line x1="46" y1="420" x2="430" y2="420" stroke="#e3d9c2"/>
+<line x1="46" y1="454" x2="430" y2="454" stroke="#e3d9c2"/>
+<line x1="46" y1="488" x2="430" y2="488" stroke="#e3d9c2"/>
+<text x="46" y="30" font-family="Georgia,serif" font-size="19" fill="#3b332a">Planta esquemática — casa 3 quartos com suíte (terreno 12×25 m)</text>
+<rect x="46.0" y="46.0" width="212.9" height="152.1" fill="#e8d9b8" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="258.9" y1="69.2" x2="258.9" y2="174.8" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 50.0 174.1 A 24 24 0 0 1 74.0 198.1" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="152.4" y="120.0" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Sala de estar/jantar</text>
+<text x="152.4" y="137.0" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">28,0 m² · jan. L</text>
+<rect x="258.9" y="46.0" width="106.4" height="76.0" fill="#e8d9b8" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="365.3" y1="57.4" x2="365.3" y2="110.6" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 262.9 98.0 A 24 24 0 0 1 286.9 122.0" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="312.1" y="82.0" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Varanda</text>
+<text x="312.1" y="99.0" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">7,0 m² · jan. L</text>
+<rect x="46.0" y="198.1" width="135.8" height="97.0" fill="#c3d4dc" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="94.1" y1="295.1" x2="133.7" y2="295.1" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 50.0 271.1 A 24 24 0 0 1 74.0 295.1" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="113.9" y="244.6" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Cozinha</text>
+<text x="113.9" y="261.6" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">11,4 m² · jan. S</text>
+<rect x="181.8" y="198.1" width="85.3" height="61.0" fill="#c3d4dc" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="214.6" y1="259.0" x2="234.4" y2="259.0" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 185.8 235.0 A 24 24 0 0 1 209.8 259.0" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="224.5" y="226.5" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Lavanderia</text>
+<text x="224.5" y="243.5" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">4,5 m² · jan. S</text>
+<rect x="267.2" y="198.1" width="76.3" height="54.5" fill="#c3d4dc" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="267.2" y1="218.7" x2="267.2" y2="231.9" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 271.2 228.6 A 24 24 0 0 1 295.2 252.6" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="305.3" y="223.3" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Banheiro social</text>
+<text x="305.3" y="240.3" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">3,6 m² · jan. O</text>
+<rect x="343.5" y="198.1" width="82.4" height="58.9" fill="#c3d4dc" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="378.1" y1="198.1" x2="391.3" y2="198.1" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 347.5 232.9 A 24 24 0 0 1 371.5 256.9" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="384.7" y="225.5" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Banheiro da suíte</text>
+<text x="384.7" y="242.5" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">4,2 m² · jan. N</text>
+<rect x="46.0" y="295.1" width="124.6" height="89.0" fill="#e6e0d4" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="99.5" y1="295.1" x2="117.1" y2="295.1" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 50.0 360.1 A 24 24 0 0 1 74.0 384.1" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="108.3" y="337.6" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Circulação</text>
+<text x="108.3" y="354.6" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">9,6 m² · jan. N</text>
+<rect x="170.6" y="295.1" width="158.4" height="113.1" fill="#cfdcc3" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="329.0" y1="325.2" x2="329.0" y2="378.0" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 174.6 384.2 A 24 24 0 0 1 198.6 408.2" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="249.8" y="349.6" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Suíte principal</text>
+<text x="249.8" y="366.6" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">15,5 m² · jan. L</text>
+<rect x="46.0" y="408.2" width="133.4" height="95.3" fill="#cfdcc3" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="86.3" y1="408.2" x2="139.1" y2="408.2" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 50.0 479.5 A 24 24 0 0 1 74.0 503.5" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="112.7" y="453.9" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Quarto 2</text>
+<text x="112.7" y="470.9" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">11,0 m² · jan. N</text>
+<rect x="179.4" y="408.2" width="133.4" height="95.3" fill="#cfdcc3" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="312.9" y1="429.5" x2="312.9" y2="482.3" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 183.4 479.5 A 24 24 0 0 1 207.4 503.5" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="246.1" y="453.9" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Quarto 3</text>
+<text x="246.1" y="470.9" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">11,0 m² · jan. L</text>
+<rect x="312.9" y="408.2" width="117.3" height="83.8" fill="#cfdcc3" stroke="#3b332a" stroke-width="2.5"/>
+<line x1="349.5" y1="408.2" x2="393.5" y2="408.2" stroke="#4a7fa5" stroke-width="5"/>
+<path d="M 316.9 468.0 A 24 24 0 0 1 340.9 492.0" fill="none" stroke="#8a6d3b" stroke-width="1.4"/>
+<text x="371.5" y="448.1" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3b332a">Escritório/estudo</text>
+<text x="371.5" y="465.1" text-anchor="middle" font-family="monospace" font-size="11" fill="#7a6a52">8,5 m² · jan. NE</text>
+<circle cx="436" cy="52" r="17" fill="none" stroke="#3b332a"/><path d="M 436 38 L 431 60 L 441 60 Z" fill="#b3542e"/><text x="436" y="84" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#3b332a">N</text>
+<rect x="46" y="524" width="34" height="7" fill="#3b332a" stroke="#3b332a"/>
+<rect x="80" y="524" width="34" height="7" fill="#f6f1e5" stroke="#3b332a"/>
+<rect x="114" y="524" width="34" height="7" fill="#3b332a" stroke="#3b332a"/>
+<rect x="148" y="524" width="34" height="7" fill="#f6f1e5" stroke="#3b332a"/>
+<rect x="182" y="524" width="34" height="7" fill="#3b332a" stroke="#3b332a"/>
+<text x="226" y="531" font-family="monospace" font-size="11" fill="#7a6a52">0 ——— 5 m · planta esquemática, sem valor de projeto executivo</text>
+</svg>
+</g>
+</svg>
