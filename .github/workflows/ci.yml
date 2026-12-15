@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara820
+          go vet ./...
+          go test ./... -count=1
+          ./bin/ara820 demo
+          ./bin/ara820 programa --quartos 4 --terreno 360
+          ./bin/ara820 planta --saida /tmp/planta-820.svg
+          ./bin/ara820 memorial > /dev/null
+          ./bin/ara820 grafico /tmp/ara820-grafico.svg
+          diff assets/grafico.svg /tmp/ara820-grafico.svg
